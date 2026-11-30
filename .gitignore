@@ -1,0 +1,11 @@
+
+# Dependências do Composer
+/vendor/
+
+# Arquivos de configuração e credenciais
+.env
+.env.*
+smtp.php
+
+# Arquivos temporários de teste
+teste_email.php

@@ -1,0 +1,1344 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    background-color: #ffffff;
+}
+
+/* LOGO */
+
+.logo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.logo img {
+    width: 100%;
+    max-width: 1300px;
+    height: 140px;
+    object-fit: contain;
+    display: block;
+}
+
+/* FRASE DA MARCA */
+
+.frase-marca {
+    text-align: center;
+    padding: 5px 15px;
+}
+
+.frase-marca h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+/* NAVEGAÇÃO */
+
+.navegacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 6%;
+    border-top: 1px solid #eeeeee;
+    border-bottom: 3px solid #bc1823;
+}
+
+.menu-esquerdo,
+.menu-direito {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.navegacao a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.navegacao a:hover {
+    color: #bc1823;
+}
+
+.icone-carrinho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.destaque {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.destaque h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 31px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.destaque p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    color: #666666;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .frase-marca h1 {
+        font-size: 21px;
+    }
+
+    .navegacao {
+        padding: 15px 5%;
+    }
+
+    .menu-esquerdo,
+    .menu-direito {
+        gap: 15px;
+    }
+
+    .navegacao a {
+        font-size: 12px;
+    }
+
+    .destaque h2 {
+        font-size: 24px;
+    }
+}
+
+
+/* CADASTRO DE PRODUTOS */
+
+.cadastro-produto {
+    width: 90%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 45px;
+    border: 1px solid #eeeeee;
+}
+
+.cadastro-produto h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cadastro-produto form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cadastro-produto label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+.cadastro-produto input,
+.cadastro-produto textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dddddd;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+}
+
+.cadastro-produto input:focus,
+.cadastro-produto textarea:focus {
+    border-color: #bc1823;
+}
+
+.cadastro-produto textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.cadastro-produto input[type="file"] {
+    background-color: #fafafa;
+}
+
+.cadastro-produto button {
+    margin-top: 20px;
+    padding: 14px;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cadastro-produto button:hover {
+    background-color: #bc1823;
+}
+
+/* BOTÃO DE CADASTRO NA PÁGINA INICIAL */
+
+.botao-cadastro {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    transition: background-color 0.3s;
+}
+
+.botao-cadastro:hover {
+    background-color: #bc1823;
+}
+
+
+/* PÁGINA DE SUCESSO */
+
+.mensagem-sucesso {
+    width: 90%;
+    max-width: 700px;
+    margin: 70px auto;
+    padding: 55px 35px;
+    text-align: center;
+    border: 1px solid #eeeeee;
+}
+
+.icone-sucesso {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 25px;
+    border: 2px solid #bc1823;
+    border-radius: 50%;
+    color: #bc1823;
+    font-size: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mensagem-sucesso h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.mensagem-sucesso p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.7;
+}
+
+.botoes-sucesso {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.botao-preto,
+.botao-branco {
+    display: inline-block;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.botao-preto {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.botao-preto:hover {
+    background-color: #bc1823;
+}
+
+.botao-branco {
+    border: 1px solid #000000;
+    color: #000000;
+}
+
+.botao-branco:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+
+/* VITRINE DE PRODUTOS */
+
+.vitrine {
+    width: 90%;
+    max-width: 1000px;
+    margin: -20px auto 70px;
+}
+
+.vitrine > h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px 20px;
+}
+
+.produto {
+    min-width: 0;
+}
+
+.produto img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.informacoes-produto {
+    padding: 15px 5px;
+}
+
+.categoria-produto {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    color: #888888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+}
+
+.produto h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 9px;
+}
+
+.preco-produto {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.sem-produtos {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    color: #777777;
+    padding: 40px 10px;
+}
+
+/* RESPONSIVIDADE DA VITRINE */
+
+@media (max-width: 900px) {
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .lista-produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .produto img {
+        height: 400px;
+    }
+}
+
+/* LINKS DOS PRODUTOS */
+
+.link-produto {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.link-produto .produto {
+    transition: opacity 0.3s;
+}
+
+.link-produto:hover .produto {
+    opacity: 0.85;
+}
+
+
+/* PÁGINA DE DETALHES DO PRODUTO */
+
+.detalhes-produto {
+    width: 90%;
+    max-width: 1100px;
+    margin: 55px auto 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+/* IMAGEM DO PRODUTO */
+
+.imagem-detalhe {
+    width: fit-content;
+    max-width: 100%;
+    background-color: transparent;
+}
+
+.imagem-detalhe img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: contain;
+    display: block;
+    border: 1px solid #bc1823;
+}
+
+/* INFORMAÇÕES DO PRODUTO */
+
+.informacoes-detalhe {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.informacoes-detalhe .categoria-produto {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    color: #888888;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.informacoes-detalhe h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.preco-detalhe {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.descricao-detalhe {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #666666;
+    margin-bottom: 35px;
+}
+
+/* BOTÃO ADICIONAR AO CARRINHO */
+
+.botao-adicionar {
+    width: 100%;
+    max-width: 350px;
+    padding: 16px;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.botao-adicionar:hover {
+    background-color: #bc1823;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    .detalhes-produto {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 30px auto 60px;
+    }
+
+    .imagem-detalhe img {
+        height: 400px;
+    }
+
+    .informacoes-detalhe h1 {
+        font-size: 34px;
+    }
+
+    .botao-adicionar {
+        max-width: 100%;
+    }
+}
+
+/* PÁGINA DO CARRINHO */
+
+.pagina-carrinho {
+    width: 90%;
+    max-width: 1000px;
+    margin: 60px auto 80px;
+}
+
+.pagina-carrinho > h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* CARRINHO VAZIO */
+
+.carrinho-vazio {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    color: #777777;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* PRODUTOS NO CARRINHO */
+
+.item-carrinho {
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    margin-bottom: 20px;
+    border: 1px solid #eeeeee;
+    background-color: #ffffff;
+}
+
+.item-carrinho img {
+    width: 150px;
+    height: 180px;
+    object-fit: contain;
+    border: 1px solid #bc1823;
+}
+
+.informacoes-carrinho h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.informacoes-carrinho p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    margin-bottom: 10px;
+    color: #555555;
+    width: 100%;
+}
+}
+
+/* TOTAL */
+
+.total-carrinho {
+    text-align: right;
+    margin: 35px 0;
+}
+
+.total-carrinho h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* BOTÃO VOLTAR */
+
+.botao-voltar {
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+    padding: 14px 25px;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    transition: background-color 0.3s;
+}
+
+.botao-voltar:hover {
+    background-color: #bc1823;
+}
+
+/* RESPONSIVIDADE DO CARRINHO */
+
+@media (max-width: 600px) {
+
+    .item-carrinho {
+        gap: 15px;
+    }
+
+    .item-carrinho img {
+        width: 110px;
+        height: 140px;
+    }
+
+    .informacoes-carrinho h2 {
+        font-size: 22px;
+    }
+
+    .total-carrinho {
+        text-align: left;
+    }
+}
+
+/* CADASTRO DE USUÁRIO */
+
+.cadastro-usuario {
+    width: 90%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 45px;
+    border: 1px solid #eeeeee;
+}
+
+.cadastro-usuario h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cadastro-usuario form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cadastro-usuario label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+.cadastro-usuario input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dddddd;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+}
+
+.cadastro-usuario input:focus {
+    border-color: #bc1823;
+}
+
+.cadastro-usuario button {
+    margin-top: 20px;
+    padding: 14px;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cadastro-usuario button:hover {
+    background-color: #bc1823;
+}
+
+.link-login {
+    margin-top: 25px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+}
+
+.link-login a {
+    color: #bc1823;
+    text-decoration: none;
+}
+
+/* BOTÃO REMOVER DO CARRINHO */
+
+.botao-remover {
+    display: inline-block;
+    margin-top: 15px;
+    color: #bc1823;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botao-remover:hover {
+    text-decoration: underline;
+}
+
+/* CONTADOR DO CARRINHO */
+
+.icone-carrinho {
+    position: relative;
+}
+
+.contador-carrinho {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    width: 17px;
+    height: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #bc1823;
+    color: #ffffff;
+    border-radius: 50%;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+}
+
+/* CAMPO DE MENSAGEM */
+
+.cadastro-usuario textarea {
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+/* CONTROLE DE QUANTIDADE DO CARRINHO */
+
+.controle-quantidade {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.controle-quantidade a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    border: 1px solid #000000;
+    color: #000000;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.controle-quantidade a:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.controle-quantidade span {
+    font-size: 13px;
+}
+
+/* BOTÃO FINALIZAR COMPRA */
+
+.botao-finalizar {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 25px;
+    background-color: #bc1823;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botao-finalizar:hover {
+    background-color: #000000;
+}
+
+
+/* FINALIZAÇÃO DA COMPRA */
+
+.finalizacao {
+    max-width: 1100px;
+    width: 90%;
+    margin: 70px auto;
+}
+
+.titulo-finalizacao {
+    margin-bottom: 35px;
+}
+
+.titulo-finalizacao h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.titulo-finalizacao p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: #777;
+}
+
+.finalizacao-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.resumo-finalizacao,
+.dados-finalizacao {
+    border: 1px solid #e5e5e5;
+    padding: 30px;
+    background-color: #fff;
+}
+
+.resumo-finalizacao h2,
+.dados-finalizacao h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.produto-finalizacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.produto-finalizacao h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.produto-finalizacao p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    color: #777;
+}
+
+.produto-finalizacao strong {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.total-finalizacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    padding-top: 15px;
+}
+
+.total-finalizacao span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+}
+
+.total-finalizacao strong {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 19px;
+    color: #bc1823;
+}
+
+.dados-cliente {
+    margin-bottom: 20px;
+}
+
+.dados-cliente p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 6px;
+}
+
+.dados-cliente strong {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+.dados-finalizacao form {
+    margin-top: 30px;
+}
+
+.opcao-pagamento {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border: 1px solid #e5e5e5;
+    padding: 16px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.opcao-pagamento:hover {
+    border-color: #bc1823;
+}
+
+.opcao-pagamento input {
+    accent-color: #bc1823;
+    width: 16px;
+    height: 16px;
+}
+
+.opcao-pagamento span {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.opcao-pagamento strong {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+}
+
+.opcao-pagamento small {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    color: #888;
+}
+
+.botao-confirmar {
+    width: 100%;
+    border: none;
+    background-color: #bc1823;
+    color: #fff;
+    padding: 15px;
+    margin-top: 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-confirmar:hover {
+    background-color: #000;
+}
+
+.voltar-carrinho {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #555;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.voltar-carrinho:hover {
+    color: #bc1823;
+}
+
+/* RESPONSIVIDADE DA FINALIZAÇÃO */
+
+@media (max-width: 750px) {
+
+    .finalizacao {
+        margin: 40px auto;
+    }
+
+    .finalizacao-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-finalizacao h1 {
+        font-size: 34px;
+    }
+
+    .resumo-finalizacao,
+    .dados-finalizacao {
+        padding: 22px;
+    }
+
+}
+
+
+/* PAGINAS DE PAGAMENTO */
+
+.pagina-pagamento {
+    width: 90%;
+    max-width: 750px;
+    margin: 70px auto;
+}
+
+.titulo-pagamento {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.titulo-pagamento span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #bc1823;
+}
+
+.titulo-pagamento h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.titulo-pagamento p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    color: #777;
+}
+
+.cartao-pagamento {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 40px;
+    border: 1px solid #e5e5e5;
+    background-color: #fff;
+}
+
+.icone-pagamento {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #bc1823;
+    color: #bc1823;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.cartao-pagamento h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.linha-pagamento {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #eeeeee;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+}
+
+.linha-pagamento span {
+    color: #777;
+}
+
+.linha-pagamento strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.valor-pagamento {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 0;
+    margin-top: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+}
+
+.valor-pagamento strong {
+    color: #bc1823;
+    font-size: 21px;
+}
+
+.aviso-pagamento {
+    background-color: #f8f8f8;
+    padding: 18px;
+    margin: 10px 0 25px;
+}
+
+.aviso-pagamento strong {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+}
+
+.aviso-pagamento p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #777;
+    margin-top: 8px;
+}
+
+.cartao-pagamento .botao-confirmar {
+    display: block;
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+
+    .pagina-pagamento {
+        margin: 40px auto;
+    }
+
+    .titulo-pagamento h1 {
+        font-size: 34px;
+    }
+
+    .cartao-pagamento {
+        padding: 25px;
+    }
+
+    .valor-pagamento strong {
+        font-size: 17px;
+    }
+
+}
+
+
+/* CONFIRMACAO DA COMPRA */
+
+.pagina-confirmacao {
+    width: 90%;
+    max-width: 750px;
+    margin: 70px auto;
+}
+
+.cartao-confirmacao {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    padding: 50px 45px;
+    text-align: center;
+}
+
+.icone-confirmacao {
+    width: 65px;
+    height: 65px;
+    border: 1px solid #bc1823;
+    color: #bc1823;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+}
+
+.subtitulo-confirmacao {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #bc1823;
+}
+
+.cartao-confirmacao h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 45px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.mensagem-confirmacao {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    color: #777;
+    line-height: 1.8;
+}
+
+.detalhes-confirmacao {
+    margin: 35px 0 25px;
+    border-top: 1px solid #eeeeee;
+}
+
+.detalhes-confirmacao div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 5px;
+    border-bottom: 1px solid #eeeeee;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+}
+
+.detalhes-confirmacao span {
+    color: #777;
+}
+
+.detalhes-confirmacao strong {
+    text-align: right;
+}
+
+.detalhes-confirmacao .valor-confirmacao {
+    color: #bc1823;
+    font-size: 17px;
+}
+
+.aviso-confirmacao {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    line-height: 1.8;
+    color: #777;
+    background-color: #f8f8f8;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.botao-voltar-loja {
+    display: inline-block;
+    background-color: #bc1823;
+    color: #ffffff;
+    padding: 15px 35px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botao-voltar-loja:hover {
+    background-color: #000000;
+}
+
+@media (max-width: 600px) {
+
+    .pagina-confirmacao {
+        margin: 40px auto;
+    }
+
+    .cartao-confirmacao {
+        padding: 35px 20px;
+    }
+
+    .cartao-confirmacao h1 {
+        font-size: 36px;
+    }
+
+}
+
+
+/* ENDEREÇO DE ENTREGA */
+
+.campos-endereco {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin: 20px 0 30px;
+}
+
+.campo-endereco {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-endereco label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.campo-endereco input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.campo-endereco input:focus {
+    border-color: #000000;
+}
+
+.campo-endereco input::placeholder {
+    color: #999999;
+}
+
+/* COMPLEMENTO OCUPA A LARGURA COMPLETA */
+
+.campo-endereco:last-child {
+    grid-column: 1 / -1;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .campos-endereco {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .campo-endereco:last-child {
+        grid-column: auto;
+    }
+
+}
